@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reservas · Porto Café</title>
+<meta name="theme-color" content="#0f2e31"><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<div class="top-ticker"><div class="wrap"><div class="ticker-track">
+  <span class="ticker-item">Brunch todos los días</span>
+  <span class="ticker-item">Café de especialidad</span>
+  <span class="ticker-item">Pedidos para recoger disponible</span>
+  <span class="ticker-item">Ambiente acogedor</span>
+  <span class="ticker-item">Tu pausa favorita en Vigo</span>
+</div></div></div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo-transparent.png" alt="Porto Café logo"><div class="brand-copy"><strong>PORTO CAFÉ</strong><span>Vigo</span></div></a>
+    <nav class="nav"><a href="index.html" class="">Inicio</a><a href="carta.html" class="">Carta</a><a href="reservas.html" class="active">Reservas</a><a href="galeria.html" class="">Galería</a><a href="contacto.html" class="">Contacto</a></nav>
+    <div class="header-actions"><a class="btn btn-primary" href="reservas.html">Reservar mesa</a></div>
+    <button class="mobile-btn" aria-label="abrir menú">☰</button>
+  </div>
+  <div class="wrap mobile-menu"><a href="index.html">Inicio</a><a href="carta.html">Carta</a><a href="reservas.html">Reservas</a><a href="galeria.html">Galería</a><a href="contacto.html">Contacto</a><a href="pedidos.html">Pedir online</a><a href="eventos.html">Eventos</a></div>
+</header>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="card reveal" style="overflow:hidden"><img class="cover-img" src="assets/terrace.jpg" alt="Ambiente de Porto Café"><div class="card-body"><div class="kicker">Reservas</div><h1 class="title-lg serif">Tu mesa, mejor presentada.</h1><p class="muted">Reserva tu mesa en pocos pasos y disfruta de Porto Café con la tranquilidad de tener tu sitio listo.</p><ul class="muted"><li>Reserva sencilla</li><li>Espacio dog friendly</li><li>Brunch todos los días</li></ul></div></div>
+    <div class="panel reveal">
+      <div class="kicker">Reservar</div><h2 class="title-lg serif">Haz tu reserva</h2>
+      <form id="reservation-form" class="form">
+        <div class="field"><label>Nombre</label><input name="nombre" required></div>
+        <div class="grid-2"><div class="field"><label>Fecha</label><input type="date" name="fecha" required></div><div class="field"><label>Hora</label><input type="time" name="hora" required></div></div>
+        <div class="grid-2"><div class="field"><label>Personas</label><select name="personas"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div><div class="field"><label>Teléfono</label><input name="telefono"></div></div>
+        <div class="field"><label>Comentarios</label><textarea name="comentarios" placeholder="Alergias, terraza, carrito, etc."></textarea></div>
+        <button class="btn btn-primary" type="submit">Reservar mesa</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="index.html"><img src="assets/logo-transparent.png" alt="Porto Café"><div class="brand-copy"><strong style="color:#fff">PORTO CAFÉ</strong><span>Vigo</span></div></a>
+          <p>Brunch, desayunos y café de especialidad en Vigo.</p>
+        </div>
+        <div><strong>Explora</strong><p><a href="carta.html">Carta</a><br><a href="pedidos.html">Pedidos online</a><br><a href="reservas.html">Reservas</a><br><a href="eventos.html">Eventos</a></p></div>
+        <div><strong>Marca</strong><p><a href="sobre-nosotros.html">Sobre nosotros</a><br><a href="faq.html">FAQ</a><br><a href="politicas-legales.html">Políticas</a><br><a href="admin/index.html">Panel interno</a></p></div>
+        <div><strong>Contacto</strong><p><a href="tel:+34986000000">+34 986 000 000</a><br><a href="https://instagram.com/portocafevigo" target="_blank">@portocafevigo</a><br><a href="https://wa.me/34986000000" target="_blank">WhatsApp</a></p></div>
+      </div>
+    </footer>
+    <div class="sticky-mobile"><a href="tel:+34986000000">Llamar</a><a href="pedidos.html">Pedir <span class="cart-count">0</span></a><a href="reservas.html">Reservar</a><a href="contacto.html">Llegar</a></div>
+    
+<script src="js/catalog.js"></script><script src="js/app.js"></script></body></html>

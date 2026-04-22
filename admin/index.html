@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panel interno · Porto Café</title><link rel="stylesheet" href="../css/styles.css"></head><body data-admin="true">
+<div class="top-ticker"><div class="wrap"><div class="ticker-track"><span class="ticker-item">Panel interno</span><span class="ticker-item">Pedidos</span><span class="ticker-item">Reservas</span><span class="ticker-item">Acceso restringido</span></div></div></div>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../index.html"><img src="../assets/logo-transparent.png" alt=""><div class="brand-copy"><strong>PORTO CAFÉ</strong><span>Gestión interna</span></div></a><div class="header-actions"><div id="admin-identity" class="admin-identity"></div><a class="btn btn-light" href="../index.html">Volver a la web</a><button class="btn btn-primary" onclick="logoutAdmin()">Cerrar sesión</button></div></div></header>
+<section class="section"><div class="wrap">
+  <div id="admin-dashboard" class="grid-4 admin-grid"></div>
+  <div class="grid-2 admin-panels" style="margin-top:28px;align-items:start">
+    <div>
+      <div class="panel-toolbar"><div><div class="kicker">Pedidos</div><h2 class="title-md serif">Gestión de pedidos</h2></div><button class="btn btn-light" onclick="exportAdminData('orders')">Exportar CSV</button></div>
+      <div class="admin-filters"><input id="order-search" placeholder="Buscar por ID, cliente o estado"><select id="order-status-filter"><option value="all">Todos los estados</option><option>Nuevo</option><option>Preparando</option><option>Listo</option><option>Entregado</option><option>Pagado</option></select></div>
+      <div id="orders-table" class="reveal"></div>
+    </div>
+    <div>
+      <div class="panel-toolbar"><div><div class="kicker">Reservas</div><h2 class="title-md serif">Gestión de reservas</h2></div><button class="btn btn-light" onclick="exportAdminData('reservations')">Exportar CSV</button></div>
+      <div class="admin-filters"><input id="reservation-search" placeholder="Buscar por cliente, fecha o teléfono"><select id="reservation-status-filter"><option value="all">Todos los estados</option><option>Pendiente</option><option>Confirmada</option><option>Completada</option><option>Cancelada</option></select></div>
+      <div id="reservations-table" class="reveal"></div>
+    </div>
+  </div>
+  <div style="margin-top:28px"><div class="panel-toolbar"><div><div class="kicker">Actividad</div><h2 class="title-md serif">Registro de acciones</h2></div></div><div id="activity-log"></div></div>
+</div></section>
+<script src="../js/catalog.js"></script><script src="../js/app.js"></script></body></html>
